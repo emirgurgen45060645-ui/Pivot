@@ -1,0 +1,1 @@
+# kurallar yok (minify kapalı)
